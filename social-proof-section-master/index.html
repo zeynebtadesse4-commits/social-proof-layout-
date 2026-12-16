@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png" />
+    <title>Frontend Mentor | Social proof section</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;500;700&display=swap" rel="stylesheet" />
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style type="text/tailwindcss">
+      @theme {
+        --font-spartan: "League Spartan", sans-serif;
+        --color-dark: hsl(300, 43%, 22%);
+        --color-pink: hsl(333, 80%, 67%);
+        --color-gray: hsl(303, 10%, 53%);
+        --color-light: hsl(300, 24%, 96%);
+      }
+    </style>
+  </head>
+
+  <body class="flex min-h-screen flex-col justify-center overflow-x-hidden bg-white bg-[url(./images/bg-pattern-top-mobile.svg),url(./images/bg-pattern-bottom-mobile.svg)] bg-[position:top_left,bottom_right] bg-no-repeat font-spartan text-[15px] text-dark lg:bg-[url(./images/bg-pattern-top-desktop.svg),url(./images/bg-pattern-bottom-desktop.svg)]">
+    <main class="mx-auto w-full max-w-[1158px] px-6 py-16">
+
+      <section class="grid gap-10 lg:grid-cols-2">
+        <div class="text-center lg:text-left">
+          <h1 class="text-4xl font-bold leading-none tracking-tight lg:max-w-sm lg:text-[56px]">
+            10,000+ of our users love our products.
+          </h1>
+          <p class="mt-6 text-base font-medium leading-relaxed text-gray lg:max-w-md lg:text-lg">
+            We only provide great products combined with excellent customer service.
+            See what our satisfied customers are saying about our services.
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-4 lg:justify-center">
+      
+        <div class="flex flex-col items-center gap-3 rounded-lg bg-light py-4 sm:flex-row sm:justify-center sm:gap-8 lg:w-[445px] lg:self-start">
+          <div class="flex gap-2" aria-hidden="true">
+            <img src="./images/icon-star.svg" alt="" />
+            <img src="./images/icon-star.svg" alt="" />
+            <img src="./images/icon-star.svg" alt="" />
+            <img src="./images/icon-star.svg" alt="" />
+            <img src="./images/icon-star.svg" alt="" />
+          </div>
+          <p class="font-bold">Rated 5 Stars in Reviews</p>
+        </div>
+
+        <div class="flex flex-col items-center gap-3 rounded-lg bg-light py-4 sm:flex-row sm:justify-center sm:gap-8 lg:w-[445px] lg:self-center">
+          <div class="flex gap-2" aria-hidden="true">
+            <img src="./images/icon-star.svg" alt="" />
+            <img src="./images/icon-star.svg" alt="" />
+            <img src="./images/icon-star.svg" alt="" />
+            <img src="./images/icon-star.svg" alt="" />
+            <img src="./images/icon-star.svg" alt="" />
+          </div>
+          <p class="font-bold">Rated 5 Stars in Report Guru</p>
+        </div>
+
+        <div class="flex flex-col items-center gap-3 rounded-lg bg-light py-4 sm:flex-row sm:justify-center sm:gap-8 lg:w-[445px] lg:self-end">
+          <div class="flex gap-2" aria-hidden="true">
+            <img src="./images/icon-star.svg" alt="" />
+            <img src="./images/icon-star.svg" alt="" />
+            <img src="./images/icon-star.svg" alt="" />
+            <img src="./images/icon-star.svg" alt="" />
+            <img src="./images/icon-star.svg" alt="" />
+          </div>
+          <p class="font-bold">Rated 5 Stars in BestTech</p>
+        </div>
+        </div>
+      </section>
+      
+      <section class="mt-12 grid gap-4 lg:mt-20 lg:grid-cols-3 lg:items-start lg:gap-8">
+      
+        <figure class="rounded-lg bg-dark p-8 text-white">
+          <figcaption class="flex items-center gap-5">
+            <img src="./images/image-colton.jpg" alt="" class="w-10 rounded-full" />
+            <div>
+              <p class="font-bold">Colton Smith</p>
+              <p class="text-pink">Verified Buyer</p>
+            </div>
+          </figcaption>
+          <blockquote class="mt-6 font-medium leading-snug">
+            “We needed the same printed design as the one we had ordered a week prior. Not only did they find the original order, but we also received it in time. Excellent!”
+          </blockquote>
+        </figure>
+
+        <figure class="rounded-lg bg-dark p-8 text-white lg:mt-4">
+          <figcaption class="flex items-center gap-5">
+            <img src="./images/image-irene.jpg" alt="" class="w-10 rounded-full" />
+            <div>
+              <p class="font-bold">Irene Roberts</p>
+              <p class="text-pink">Verified Buyer</p>
+            </div>
+          </figcaption>
+          <blockquote class="mt-6 font-medium leading-snug">
+            “Customer service is always excellent and very quick turn around. Completely delighted with the simplicity of the purchase and the speed of delivery.”
+          </blockquote>
+        </figure>
+
+        <figure class="rounded-lg bg-dark p-8 text-white lg:mt-8">
+          <figcaption class="flex items-center gap-5">
+            <img src="./images/image-anne.jpg" alt="" class="w-10 rounded-full" />
+            <div>
+              <p class="font-bold">Anne Wallace</p>
+              <p class="text-pink">Verified Buyer</p>
+            </div>
+          </figcaption>
+          <blockquote class="mt-6 font-medium leading-snug">
+            “Put an order with this company and can only praise them for the very high standard. Will definitely use them again and recommend them to everyone!”
+          </blockquote>
+        </figure>
+      </section>
+    </main>
+
+    <footer class="pb-4 text-center text-xs">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge" class="underline">Frontend Mentor</a>.
+      Coded by <a href="#" class="underline">Zeyneb Tadesse</a>.
+    </footer>
+  </body>
+</html>
